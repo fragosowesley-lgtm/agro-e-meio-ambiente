@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Agro e Meio Ambiente - Equilíbrio Sustentável</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<section id="inicio" class="tela ativa">
+
+    <div class="overlay">
+
+        <h1>🌎 Agro e Meio Ambiente</h1>
+
+        <h2>Equilíbrio Sustentável</h2>
+
+        <p>
+            Tome decisões inteligentes e descubra como
+            equilibrar produção agrícola e preservação ambiental.
+        </p>
+
+        <button id="btnIniciar">
+            Iniciar Jornada
+        </button>
+
+    </div>
+
+</section>
+
+<section id="jogo" class="tela">
+
+    <header>
+
+        <h1>🚜 Painel da Fazenda</h1>
+
+    </header>
+
+    <div class="painel">
+
+        <div class="card">
+            <h3>💧 Água</h3>
+            <div class="barra">
+                <div id="agua"></div>
+            </div>
+            <span id="txtAgua">100</span>
+        </div>
+
+        <div class="card">
+            <h3>🌱 Solo</h3>
+            <div class="barra">
+                <div id="solo"></div>
+            </div>
+            <span id="txtSolo">100</span>
+        </div>
+
+        <div class="card">
+            <h3>🌳 Biodiversidade</h3>
+            <div class="barra">
+                <div id="bio"></div>
+            </div>
+            <span id="txtBio">100</span>
+        </div>
+
+        <div class="card">
+            <h3>🌾 Produção</h3>
+            <div class="barra">
+                <div id="producao"></div>
+            </div>
+            <span id="txtProducao">100</span>
+        </div>
+
+        <div class="card">
+            <h3>💰 Lucro</h3>
+            <div class="barra">
+                <div id="lucro"></div>
+            </div>
+            <span id="txtLucro">100</span>
+        </div>
+
+    </div>
+
+    <div class="evento">
+
+        <img id="imagemEvento" src="" alt="Evento">
+
+        <h2 id="pergunta"></h2>
+
+        <button id="opcao1"></button>
+
+        <button id="opcao2"></button>
+
+    </div>
+
+</section>
+
+<section id="resultado" class="tela">
+
+    <div class="relatorio">
+
+        <h1 id="tituloFinal"></h1>
+
+        <div id="dadosFinais"></div>
+
+        <div id="historico"></div>
+
+        <button onclick="location.reload()">
+            Jogar Novamente
+        </button>
+
+    </div>
+
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
